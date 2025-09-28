@@ -1,0 +1,42 @@
+{
+    "feature_names": [
+        "Transaction Amount",
+        "Transaction Frequency",
+        "Recipient Blacklist Status",
+        "Device Fingerprinting",
+        "VPN or Proxy Usage",
+        "Behavioral Biometrics",
+        "Time Since Last Transaction",
+        "Social Trust Score",
+        "Account Age",
+        "High-Risk Transaction Times",
+        "Past Fraudulent Behavior Flags",
+        "Location-Inconsistent Transactions",
+        "Normalized Transaction Amount",
+        "Transaction Context Anomalies",
+        "Fraud Complaints Count",
+        "Merchant Category Mismatch",
+        "User Daily Limit Exceeded",
+        "Recent High-Value Transaction Flags"
+    ],
+    "preprocessed_values": [
+        11.250756799888789,
+        1.8021089956184189,
+        -9.439611139164148e-05,
+        -0.00015246935046804848,
+        -3.8992132316584707e-05,
+        0.11409372171032045,
+        6.557571080001249,
+        5.330596680560786,
+        1.2132081642824937,
+        -0.00029753593904521054,
+        -0.00012479040713478148,
+        -0.0003932530815273307,
+        0.16156499970097882,
+        0.21773364101162862,
+        -0.0004136211594320102,
+        -7.989777924183084e-05,
+        -0.00018017575883811873,
+        -7.86246279040564e-05
+    ]
+}
